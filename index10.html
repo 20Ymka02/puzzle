@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Пазл</title>
+    <style>
+        
+        body { margin: 0; background-color: #f0f0f0; }
+
+        .page-layout {
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+            min-height: 100vh;
+        }
+
+        .header, .footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-family: Arial;
+        }
+
+        
+        .flex-container {
+            display: flex;
+            flex-wrap: wrap;       
+            width: 800px;          
+            margin: 40px auto;     
+            padding: 0;
+            line-height: 0;
+            font-size: 0;
+            background: white;
+            border: 5px solid #333;
+        }
+
+       
+        .flex-container img {
+            width: 200px !important;  
+            height: 200px !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            display: block;
+        }
+
+        
+        .extra-piece {
+            display: none !important;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-layout">
+        <header class="header">
+            <h1>Iryna Melnyk</h1>
+            <p>Puzzle: Butterflies</p>
+        </header>
+
+        <main>
+            <div class="flex-container">
+                <img src="puzzle1_Q.jpg">
+                <img src="puzzle1_G.jpg">
+                <img src="puzzle1_A.jpg">
+                <img src="puzzle1_J.jpg">
+                <img src="puzzle1_M.jpg">
+                <img src="puzzle1_P.jpg">
+                <img src="puzzle1_B.jpg">
+                <img src="puzzle1_H.jpg">
+                <img src="puzzle1_O.jpg">
+                <img src="puzzle1_E.jpg">
+                <img src="puzzle1_N.jpg">
+                <img src="puzzle1_C.jpg">
+                <img src="puzzle1_I.jpg">
+                <img src="puzzle1_F.jpg">
+                <img src="puzzle1_L.jpg">
+                <img src="puzzle1_K.jpg">
+                
+                
+                
+                <img src="puzzle1_D.jpg" class="extra-piece">
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Date: 15.05.2026</p>
+        </footer>
+    </div>
+
+</body>
+</html>
